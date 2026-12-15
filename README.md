@@ -2,7 +2,7 @@
 
 Estudiante de último año de **Ingeniería en Sistemas de Información** en la **UTN — Facultad Regional Concepción del Uruguay (FRCU)** y **Técnico Mecánico Electricista**.
 
-Me interesa tanto el **desarrollo web y de APIs** como la **gestión de proyectos, el análisis funcional y las metodologías ágiles (Scrum / Kanban)**. Busco mi primera oportunidad profesional en roles **Trainee / Junior** —ya sea en desarrollo de software o en posiciones funcionales/de producto— donde pueda aportar capacidad analítica, organización y código limpio para resolver problemas reales.
+Me interesa tanto el **desarrollo web y de APIs** como la **gestión de proyectos, el análisis funcional y las metodologías ágiles (Scrum / Kanban)**. Busco oportunidades laborales en roles **Trainee / Junior** —ya sea en desarrollo de software o en posiciones funcionales/de producto— donde pueda aportar capacidad analítica, organización y código limpio para resolver problemas reales.
 
 ---
 
