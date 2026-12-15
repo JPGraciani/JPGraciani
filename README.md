@@ -20,3 +20,5 @@ Me interesa tanto el **desarrollo web y de APIs** como la **gestión de proyecto
 #### 🌐 Idiomas
 * **Español:** Nativo
 * **Inglés:** Intermedio (nivel B2 — comunicación oral, lectura técnica y redacción)
+#### 📫 Contacto
+* **LinkedIn:** [linkedin.com/in/juan-pablo-graciani](https://www.linkedin.com/in/juan-pablo-graciani/)
